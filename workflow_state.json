@@ -1,0 +1,41 @@
+{
+  "workflow_name": "Product Recommendation System",
+  "created_at": "2026-02-12",
+  "agents": [
+    {
+      "agent_id": "698e4b94ab34a3b4f4a80522",
+      "name": "Product Recommendation Agent",
+      "type": "text_with_knowledge_base",
+      "node_id": "product_recommendation_agent",
+      "rag_id": "698e4b7af5641c2d3c482f1b",
+      "rag_name": "productcatalogkbzw98",
+      "model": "openai/gpt-4.1",
+      "provider": "openai",
+      "temperature": 0.5,
+      "top_p": 0.95,
+      "has_knowledge_base": true,
+      "knowledge_base_info": {
+        "rag_id": "698e4b7af5641c2d3c482f1b",
+        "rag_name": "productcatalogkbzw98",
+        "collection_name": "productcatalogkbzw98",
+        "description": "Knowledge base containing product catalog information for personalized product recommendations, comparisons, and purchasing guidance"
+      },
+      "response_schema_file": "response_schemas/product_recommendation_agent_response.json"
+    }
+  ],
+  "knowledge_bases": [
+    {
+      "rag_id": "698e4b7af5641c2d3c482f1b",
+      "rag_name": "productcatalogkbzw98",
+      "collection_name": "productcatalogkbzw98",
+      "name": "product_catalog_kb",
+      "description": "Knowledge base containing product catalog information for personalized product recommendations, comparisons, and purchasing guidance",
+      "linked_agent": "Product Recommendation Agent"
+    }
+  ],
+  "schedules": [],
+  "workflow_type": "single_agent_with_knowledge_base",
+  "total_agents": 1,
+  "total_knowledge_bases": 1,
+  "total_schedules": 0
+}

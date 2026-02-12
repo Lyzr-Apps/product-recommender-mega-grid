@@ -1,0 +1,54 @@
+{
+  "agent_name": "Product Recommendation Agent",
+  "agent_id": "698e4b94ab34a3b4f4a80522",
+  "description": "Engages customers in conversation to understand their needs, searches product catalog, and provides personalized recommendations with detailed information, comparisons, and purchasing guidance",
+  "agent_type": "json",
+  "accessor": "result",
+  "auto_generated": true,
+  "response_schema": {
+    "result": {
+      "message": "string",
+      "recommendations": [
+        {
+          "product_name": "string",
+          "product_id": "string",
+          "description": "string",
+          "key_features": [
+            "string"
+          ],
+          "price": "string",
+          "why_recommended": "string",
+          "rating": "string"
+        }
+      ],
+      "comparison": "string",
+      "next_questions": [
+        "string"
+      ],
+      "purchasing_guidance": "string"
+    }
+  },
+  "example_response": {
+    "result": {
+      "message": "Conversational response to the customer",
+      "recommendations": [
+        {
+          "product_name": "Name of the product",
+          "product_id": "Product identifier",
+          "description": "Brief product description",
+          "key_features": [
+            "sample string"
+          ],
+          "price": "Price information",
+          "why_recommended": "Explanation of why this product fits customer needs",
+          "rating": "Product rating"
+        }
+      ],
+      "comparison": "Comparison summary if multiple products recommended",
+      "next_questions": [
+        "sample string"
+      ],
+      "purchasing_guidance": "Guidance for making purchase decision"
+    }
+  }
+}
